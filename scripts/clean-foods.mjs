@@ -16,17 +16,25 @@ const cleanedData = {
 };
 
 // Infer the structure of the food entries
+  // Designed to handle different types of inputs:
+  // Array of strings
+  // Array of objects
+  // Array of array
 function describeValues(values) {
+
   const types = [...new Set(
+    // map iterates every element and transforms it into something else
     values.map(value => {
-      if (value === null) return 'null';
-      if (Array.isArray(value)) return 'array';
+      if (value === null) return 'null';  // typeof null returns "object"
+      if (Array.isArray(value)) return 'array'; // typeof ["A", "B"] also returns "object"
       return typeof value;
     })
   )];
 
   // If all values are objects, inspect their properties
   if (types.length === 1 && types[0] === 'object') {
+
+    // produce array of unique data types
     const keys = [...new Set(
       values.flatMap(value => Object.keys(value))
     )];
