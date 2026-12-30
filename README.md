@@ -16,4 +16,14 @@ Atribuição obrigatória da fonte:
 - [Documentação da API — Matvaretabellen](https://www.matvaretabellen.no/en/api/)
 
 
+## Data processing
+
+From the API of the official website three files were recovered to build the current lookup:
+- https://www.matvaretabellen.no/api/en/foods.json
+- https://www.matvaretabellen.no/api/en/food-groups.json
+- https://www.matvaretabellen.no/api/en/nutrients.json
+
+Since the 'langualCodes' is not required as a point of entry for the wanted search, the original 'foods.json' files was processed to remove the original association of each food of the respective langualCodes. This makes the file to be processes smaller and lightweight, and ultimately removes redundant information, considering the wanted point of entry for the intended search.
+
+
 
