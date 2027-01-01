@@ -1,3 +1,5 @@
+/* <-- Developed by: Marina Reva --> */
+
 import fs from 'node:fs';
 
 const inputPath = './src/data/foods.json';
