@@ -1,0 +1,221 @@
+
+========================================
+NUTRIENTS HIERARCHY
+========================================
+
+STRUCTURE SUMMARY
+-----------------
+Total records: 57
+Root elements: 6
+Duplicate IDs: 0
+Missing parents: 23
+Self-references: 0
+Circular relationships: 0
+Ambiguous parents: 0
+
+TREE STRUCTURE
+--------------
+Water (Vann)
+Fat (Fett)
+    ├── Saturated fatty acids (Mettet)
+    │   ├── C12:0 (lauric acid) (C12:0Laurinsyre)
+    │   ├── C14:0 (myristic acid) (C14:0Myristinsyre)
+    │   ├── C16:0 (palmitic acid) (C16:0Palmitinsyre)
+    │   └── C18:0 (stearic acid) (C18:0Stearinsyre)
+    ├── Trans fatty acids (Trans)
+    ├── Monounsaturated fatty acids (Enumet)
+    │   ├── C16:1 sum (palmitoleic acid) (C16:1)
+    │   └── C18:1 sum (oleic acid) (C18:1)
+    ├── Polyunsaturated fatty acids (Flerum)
+    │   ├── C18:2n-6 (linoleic acid) (C18:2n-6Linolsyre)
+    │   ├── C18:3n-3 (alpha-linolenic acid) (C18:3n-3AlfaLinolensyre)
+    │   ├── C20:3n-3 (eicosatrienoic acid) (C20:3n-3Eikosatriensyre)
+    │   ├── C20:3n-6 (dihomo-gamma-linolenic acid, DGLA) (C20:3n-6DihomoGammaLinolensyre)
+    │   ├── C20:4n-3 (eicosatetraenoic acid) (C20:4n-3Eikosatetraensyre)
+    │   ├── C20:4n-6 (arachidonic acid) (C20:4n-6Arakidonsyre)
+    │   ├── C20:5n-3 (eicosapentaenoic acid, EPA) (C20:5n-3Eikosapentaensyre)
+    │   ├── C22:5n-3 (docosapentaenoic acid, DPA) (C22:5n-3Dokosapentaensyre)
+    │   └── C22:6n-3 (docosahexaenoic acid, DHA) (C22:6n-3Dokosaheksaensyre)
+    ├── Omega-3 (Omega-3)
+    ├── Omega-6 (Omega-6)
+    └── Cholesterol (Kolest)
+Carbohydrate (Karbo)
+    ├── Starch (Stivel)
+    ├── Sugar, total (Mono+Di)
+    ├── Sugar, added (Sukker)
+    └── Sugar, free (SUGAN)
+Dietary fibre (Fiber)
+Protein (Protein)
+Alcohol (Alko)
+
+Records not reachable from a root:
+  Retinol (Retinol)
+  Beta-carotene (B-karo)
+
+VALIDATION DETAILS
+------------------
+
+duplicateIds: 0
+
+missingParents: 23
+[
+  { id: 'NaCl', parentId: 'Minerals' },
+  { id: 'Vit A', parentId: 'FatSolubleVitamins' },
+  { id: 'Vit A RE', parentId: 'FatSolubleVitamins' },
+  { id: 'Vit D', parentId: 'FatSolubleVitamins' },
+  { id: 'Vit E', parentId: 'FatSolubleVitamins' },
+  { id: 'Vit B1', parentId: 'WaterSolubleVitamins' },
+  { id: 'Vit B2', parentId: 'WaterSolubleVitamins' },
+  { id: 'Niacin', parentId: 'WaterSolubleVitamins' },
+  { id: 'NIAEQ', parentId: 'WaterSolubleVitamins' },
+  { id: 'Vit B6', parentId: 'WaterSolubleVitamins' },
+  { id: 'Folat', parentId: 'WaterSolubleVitamins' },
+  { id: 'Vit B12', parentId: 'WaterSolubleVitamins' },
+  { id: 'Vit C', parentId: 'WaterSolubleVitamins' },
+  { id: 'Ca', parentId: 'Minerals' },
+  { id: 'Fe', parentId: 'TraceElements' },
+  { id: 'Na', parentId: 'Minerals' },
+  { id: 'K', parentId: 'Minerals' },
+  { id: 'Mg', parentId: 'Minerals' },
+  { id: 'Zn', parentId: 'TraceElements' },
+  { id: 'Se', parentId: 'TraceElements' },
+  { id: 'Cu', parentId: 'TraceElements' },
+  { id: 'P', parentId: 'Minerals' },
+  { id: 'I', parentId: 'TraceElements' }
+]
+
+selfReferences: 0
+
+circularRelationships: 0
+
+ambiguousParents: 0
+
+Reachable records: 32
+Total records: 57
+
+========================================
+FOOD GROUPS HIERARCHY
+========================================
+
+STRUCTURE SUMMARY
+-----------------
+Total records: 94
+Root elements: 16
+Duplicate IDs: 0
+Missing parents: 0
+Self-references: 0
+Circular relationships: 0
+Ambiguous parents: 0
+
+TREE STRUCTURE
+--------------
+Dairy products (1)
+    ├── Milk (1.1)
+    ├── Yoghurt (1.2)
+    ├── Cream and sour cream (1.3)
+    └── Cheese (1.4)
+        ├── Other cheese (1.4.4)
+        ├── Whey cheese (1.4.5)
+        ├── Fresh cheese (1.4.6)
+        ├── Hard cheese (1.4.7)
+        ├── Mould cheese (1.4.8)
+        └── Processed cheese (1.4.9)
+Egg (2)
+Meat and poultry (3)
+    ├── Poultry (3.1)
+    ├── Lamb (3.2)
+    ├── Beef and veal (3.3)
+    ├── Pork (3.4)
+    ├── Meat products (3.5)
+    ├── Poultry or meat dishes (3.7)
+    ├── Minced meat (3.8)
+    ├── Offal (3.9)
+    └── Game meat (3.10)
+Fish and shellfish (4)
+    ├── Fish (4.1)
+    │   ├── Fatty fish (4.1.1)
+    │   ├── Lean fish (4.1.2)
+    │   └── Fish offal (4.1.5)
+    ├── Fish and shellfishes dishes (4.2)
+    ├── Shellfish (4.3)
+    └── Fish products (4.4)
+Cereals, bread and cakes (5)
+    ├── Flour (5.1)
+    ├── Grain, rice and pasta (5.2)
+    ├── Breakfast cereals (5.3)
+    ├── Bread and rolls, home-made (5.5)
+    │   ├── Other bread products, home-made (5.5.1)
+    │   ├── White bread, home-made (5.5.2)
+    │   └── Coarse bread, home-made (5.5.3)
+    ├── Bread and rolls, industrially made (5.6)
+    │   ├── Other bread products (5.6.1)
+    │   ├── Extra coarse bread (5.6.2)
+    │   ├── White bread (5.6.3)
+    │   ├── Coarse bread (5.6.4)
+    │   └── Semi-coarse bread (5.6.5)
+    ├── Crisp bread and flatbread (5.7)
+    ├── Biscuits and cookies (5.8)
+    ├── Pancakes and waffles (5.9)
+    ├── Cakes and sweet bakery (5.10)
+    └── Porridge (5.12)
+Vegetables (6)
+    ├── Vegetables, raw and prepared (6.2)
+    └── Vegetable products (6.6)
+Sugar and sweet products (7)
+    ├── Sugar and honey (7.1)
+    ├── Chocolate and sweets (7.2)
+    ├── Desserts and ice cream (7.3)
+    └── Sweet spreads (7.4)
+Cooking fat (8)
+    ├── Margarine and butter (8.1)
+    ├── Oils (8.2)
+    ├── Mayonnaise and mayonnaise salads (8.3)
+    └── Other fats (8.5)
+Beverages (9)
+    ├── Coffe and tea (9.1)
+    ├── Juice and smoothies (9.2)
+    ├── Beer, wine, spirit etc (9.3)
+    ├── Soft drink and energy drink (9.4)
+    ├── Plant-based beverages (9.5)
+    └── Water and mineral water (9.6)
+Other foods and dishes (10)
+    ├── Snacks (10.5)
+    ├── Vegetarian products and dishes (10.6)
+    ├── Miscellaneous ingredients (10.7)
+    ├── Dishes (10.9)
+    │   ├── Lunch dishes (10.9.1)
+    │   ├── Pizza and taco (10.9.2)
+    │   ├── Salads (10.9.3)
+    │   └── Soups and casseroles (10.9.4)
+    ├── Food supplements (10.10)
+    └── Dinner products (10.11)
+Infant food (11)
+Legumes (12)
+Fruit and berries (13)
+    ├── Berries (13.1)
+    ├── Fruit (13.2)
+    └── Fruit and berries products (13.3)
+Nuts and seeds (14)
+    ├── Seeds (14.1)
+    ├── Nuts (14.2)
+    └── Nuts and seed products (14.3)
+Potatoes (15)
+    ├── Potatoes, raw and prepared (15.1)
+    └── Potato products (15.2)
+Herbs and spices (16)
+
+VALIDATION DETAILS
+------------------
+
+duplicateIds: 0
+
+missingParents: 0
+
+selfReferences: 0
+
+circularRelationships: 0
+
+ambiguousParents: 0
+
+Reachable records: 94
+Total records: 94

@@ -23,6 +23,13 @@ From the API of the official website three files were retrived to build the curr
 - https://www.matvaretabellen.no/api/en/food-groups.json
 - https://www.matvaretabellen.no/api/en/nutrients.json
 
-Since `langualCodes` is not required as an entry point for the intended search, the original `foods.json` files was processed to remove the `langalCodes` association of each food entry. This makes the processed file smaller and lightweight, while removing redundant information.
+Since `langualCodes` is not required as an entry point for the intended search, the original `foods.json` files was processed to remove the `langalCodes` association of each food entry. This makes the processed file `foods-clean.json` smaller and lightweight, while removing redundant information.
+
+
+### Handling undefined nutrient entries
+
+- After initially importing `foods-clean.json` into the JavaScript application, it was detected that the original Matvaretabellen dataset contains 43 distinct nutrient IDs that have no corresponding definitions in the imported nutrient catalogue and no quantified values (`sourceId: "10"`). These entries are unquantified across all food entries.
+- Hence, these entries are excluded from the application's usable nutrient data and are not displayed or included in nutritional calculations.
+- Nevertheless, the original records in the dataset remain untouched, preserving all constituent records for potential future compatibility if the source database is updated and these values become available.
 
 
